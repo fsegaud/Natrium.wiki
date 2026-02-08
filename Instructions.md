@@ -1,3 +1,5 @@
+**Note:** Most instructions that accept registers as destination or operands also accept special registers `ra` (return address) and `sp` (stack pointer), even if not specified in the following tables.
+
 ## Arithmetics Instructions
 
 | Operator | (D)estination   | (L)eft Operand   | (R)ight Operand   | Comment | Error |
