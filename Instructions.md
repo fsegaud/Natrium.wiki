@@ -1,9 +1,9 @@
-# Arithmetics Instructions
+## Arithmetics Instructions
 
-# Bitwise Instructions
+## Bitwise Instructions
 
-# Devices Instructions
+## Devices Instructions
 
-# Comparison Instructions
+## Comparison Instructions
 
-# Branching Instructions
+## Branching Instructions
