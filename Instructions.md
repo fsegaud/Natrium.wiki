@@ -1,6 +1,6 @@
 ## Arithmetics Instructions
 
-| Operator | Destination (D) | Left Operand (L) | Right Operand (R) | Comment | Error |
+| Operator | (D)estination   | (L)eft Operand   | (R)ight Operand   | Comment | Error |
 |----------|-----------------|------------------|-------------------|---------|-------|
 | `add` | r? | r?/num | r?/num | Adds L and R into D. |  |
 | `sub` | r? | r?/num | r?/num | Subtracts R from L into D. |  |
@@ -14,7 +14,7 @@
 
 ## Bitwise Instructions
 
-| Operator | Destination (D) | Left Operand (L) | Right Operand (R) | Comment | Error |
+| Operator | (D)estination   | (L)eft Operand   | (R)ight Operand   | Comment | Error |
 |----------|-----------------|------------------|-------------------|---------|-------|
 | `not` | r? | r?/num |   | Performs a bitwise NOT of L and store result into D. |  |
 | `and` | r? | r?/num | r?/num | Performs a bitwise AND of L and R and store result into D. |  |
@@ -25,7 +25,7 @@
 
 ## Devices Instructions
 
-| Operator | Destination (D) | Left Operand (L) | Right Operand (R) | Comment | Error |
+| Operator | (D)estination   | (L)eft Operand   | (R)ight Operand   | Comment | Error |
 |----------|-----------------|------------------|-------------------|---------|-------|
 | `ld` | r? | dD.R |  | Loads register R of device D and stores result in D. | `DeviceOutOfBound` `DeviceUnplugged` `DeviceFailed` |
 | `st` | dD.R | r?/num |  | Set register R of device D and to the value stored in in D. | `DeviceOutOfBound` `DeviceUnplugged` `DeviceFailed` |
